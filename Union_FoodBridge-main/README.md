@@ -235,15 +235,6 @@ $$\text{CO}_2 \text{ Mitigation (kg)} = \text{Meals Rescued} \times 2.5\text{ kg
 
 ---
 
-## 👥 Team UNION (Netaji Subhas University of Technology)
-
-- **Yogita Chourasia** - *Team Lead & AI Integration*
-- **Sayesha Varshney** - *Full-Stack Lead & Cloud Architecture*
-- **Mohd Kashif Farhan** - *Backend API & Matching Algorithms*
-- **Suraj Sah** - *Frontend UI/UX & Verification Ledger*
-
----
-
 ## 📄 License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
